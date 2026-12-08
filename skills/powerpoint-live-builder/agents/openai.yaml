@@ -1,0 +1,4 @@
+interface:
+  display_name: "教学备课 PowerPoint 生成与展示"
+  short_description: "生成通用备课教学 PPT、课堂动画及按需现场搭建展示"
+  default_prompt: "Use $powerpoint-live-builder to prepare a learner-centered animated teaching PowerPoint; only show the live build when I explicitly request it."
